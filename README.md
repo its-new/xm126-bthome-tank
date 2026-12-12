@@ -1,7 +1,7 @@
 # XM126 Tank Volume (BTHome + BLE DFU)
 
-[![Build status](https://github.com/ThyMYthOS/xm126-bthome-tank/actions/workflows/build.yml/badge.svg)](https://github.com/ThyMYthOS/xm126-bthome-tank/actions/workflows/build.yml)
-[![Latest release](https://img.shields.io/github/v/release/ThyMYthOS/xm126-bthome-tank?label=version)](https://github.com/ThyMYthOS/xm126-bthome-tank/releases/latest)
+[![Build status](https://github.com/its-new/xm126-bthome-tank/actions/workflows/build.yml/badge.svg)](https://github.com/its-new/xm126-bthome-tank/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/its-new/xm126-bthome-tank?label=version)](https://github.com/its-new/xm126-bthome-tank/releases/latest)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-compatible-41BDF5?logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
 [![BTHome v2](https://img.shields.io/badge/BTHome-v2-006e6e)](https://bthome.io/)
 
